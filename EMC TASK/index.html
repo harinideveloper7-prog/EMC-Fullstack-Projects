@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Error Makes Clever</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: white;
+      color: #1f2937;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 60px;
+      background-color: white;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    .logo-img {
+      height: 40px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #1f2937;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .nav-links a.active {
+      color: #f59e0b;
+      font-weight: bold;
+    }
+
+    .login-btn {
+      background-color: #1e293b;
+      color: white;
+      text-decoration: none;
+      padding: 10px 26px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .hero {
+      padding: 90px 60px 80px 60px;
+      background-color: white;
+    }
+
+    .headline {
+      font-size: 52px;
+      line-height: 1.25;
+      font-weight: 800;
+      max-width: 950px;
+    }
+
+    .blue-text {
+      color: #2d8cff;
+    }
+
+    .cursor {
+      color: #1f2937;
+      font-weight: normal;
+    }
+
+    .stats-row {
+      display: flex;
+      gap: 65px;
+      margin-top: 55px;
+    }
+
+    .stat-box h2 {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .stat-box p {
+      font-size: 14px;
+      color: #6b7280;
+    }
+
+    .companies {
+      text-align: center;
+      padding: 40px 60px 60px 60px;
+    }
+
+    .companies-title {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 28px;
+    }
+
+    .company-logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      flex-wrap: wrap;
+    }
+
+    .company-logos img {
+      height: 36px;
+      width: auto;
+      object-fit: contain;
+      filter: grayscale(100%);
+      opacity: 0.75;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/emc-logo.png" alt="Error Makes Clever Logo" class="logo-img">
+      <span class="logo-text">Error Makes Clever</span>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#" class="active">Home</a>
+      <a href="#">Live Bootcamp ▾</a>
+      <a href="#">Workshop ▾</a>
+      <a href="#">Crash Courses</a>
+      <a href="#">Student Reviews</a>
+      <a href="#">Blogs</a>
+      <a href="#">Careers</a>
+    </nav>
+
+    <a href="#" class="login-btn">Login</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="headline">
+          Helping you become outstanding<br>
+          by Making Tech <span class="blue-text">Unforgettabl</span><span class="cursor">|</span>
+        </h1>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <h2>5000+</h2>
+            <p>Impact on student</p>
+          </div>
+          <div class="stat-box">
+            <h2>1.5M+</h2>
+            <p>Digitally Reached</p>
+          </div>
+          <div class="stat-box">
+            <h2>47M+</h2>
+            <p>Viewers Globally</p>
+          </div>
+          <div class="stat-box">
+            <h2>15LPA</h2>
+            <p>Highest CTC</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="companies">
+      <p class="companies-title">Where do our students work?</p>
+      <div class="company-logos">
+        <img src="images/tata.png" alt="Tata">
+        <img src="images/pickmyad.png" alt="pickmy ad">
+        <img src="images/resultticks.png" alt="Resulticks">
+        <img src="images/eurofins.png" alt="eurofins">
+        <img src="images/handbuilt-apps.png" alt="Handbuilt Apps">
+        <img src="images/7-eagles.png" alt="7 Eagles">
+      </div>
+    </section>
+  </main>
+
+</body>
+
+</html>
