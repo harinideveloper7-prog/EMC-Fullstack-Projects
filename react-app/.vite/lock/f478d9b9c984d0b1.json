@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/harinidharma/Desktop/EMC-FullStack-Projects/react-app",
+  "configFile": null,
+  "mode": "development",
+  "pid": 6513,
+  "startTime": "darwin:Tue Dec  8 18:10:59 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
